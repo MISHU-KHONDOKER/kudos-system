@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kudos Dashboard</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Kudos – Appreciate Your Colleagues</h1>
+      <div id="user-info">
+        <span id="user-name"></span>
+        <button id="logout-btn">Logout</button>
+        <a href="/admin.html" id="admin-link" style="display:none;">Admin Panel</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="give-kudos">
+        <h2>Give Kudos</h2>
+        <form id="kudos-form">
+          <select id="receiver-select" required>
+            <option value="">Select a colleague...</option>
+          </select>
+          <textarea id="message" rows="3" maxlength="500" placeholder="Write your appreciation message..."></textarea>
+          <div class="char-count">0 / 500</div>
+          <button type="submit">Send Kudos</button>
+          <div id="form-error" class="error"></div>
+        </form>
+      </section>
+
+      <section class="feed">
+        <h2>Public Feed</h2>
+        <div id="kudos-feed"></div>
+        <button id="load-more" style="display:none;">Load More</button>
+      </section>
+    </main>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
